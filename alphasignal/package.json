@@ -1,0 +1,16 @@
+{
+  "name": "alphasignal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AlphaSignal - serverless algo-trading signal & backtest platform",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.550.0",
+    "@aws-sdk/lib-dynamodb": "^3.550.0",
+    "@aws-sdk/client-s3": "^3.550.0",
+    "@aws-sdk/client-sqs": "^3.550.0",
+    "@aws-sdk/client-sns": "^3.550.0",
+    "@aws-sdk/client-sfn": "^3.550.0",
+    "@aws-sdk/client-secrets-manager": "^3.550.0",
+    "@aws-sdk/client-bedrock-runtime": "^3.550.0"
+  }
+}

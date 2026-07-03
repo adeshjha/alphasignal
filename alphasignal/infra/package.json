@@ -1,0 +1,20 @@
+{
+  "name": "alphasignal-infra",
+  "version": "1.0.0",
+  "bin": {
+    "alphasignal": "bin/alphasignal.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "cdk": "cdk"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "aws-cdk": "^2.140.0",
+    "aws-cdk-lib": "^2.140.0",
+    "constructs": "^10.3.0",
+    "typescript": "^5.4.0",
+    "esbuild": "^0.20.0"
+  }
+}

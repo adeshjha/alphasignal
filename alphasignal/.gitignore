@@ -1,0 +1,9 @@
+node_modules/
+cdk.out/
+dist/
+.next/
+*.js
+!next.config.js
+!postcss.config.js
+outputs.json
+.env.local
